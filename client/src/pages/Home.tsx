@@ -490,31 +490,7 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Stats Bar */}
-        <div className="bg-gray-950 px-8 lg:px-16 py-6">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
-            {STATS.map((stat, i) => (
-              <motion.div
-                key={stat.label}
-                initial={{ opacity: 0, y: 16 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1, duration: 0.4 }}
-                className="text-center"
-              >
-                <div
-                  className="text-3xl font-bold"
-                  style={{ color: "var(--teal)", fontFamily: "var(--font-heading)" }}
-                >
-                  <AnimatedCounter value={stat.value} suffix={stat.suffix} />
-                </div>
-                <div className="text-gray-400 text-xs mt-1" style={{ fontFamily: "var(--font-body)" }}>
-                  {stat.label}
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
+
 
         {/* Content Sections */}
         <div className="px-8 lg:px-16 max-w-4xl">
